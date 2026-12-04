@@ -3,5 +3,5 @@ module "ec2" {
     project = "var.project"
     environment = "var.environment"
     component = "var.component"
-    security_group_ids = "var.security_group_ids"
+    sg_ids = var.security_group_ids
 }

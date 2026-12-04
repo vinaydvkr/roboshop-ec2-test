@@ -1,11 +1,11 @@
-output "public_ip" {
-    value = module.ec2.public.ip
+output "pub_ip" {
+    value = module.ec2.public_ip
 }
 
-output "private_ip" {
-    value = module.ec2.private.ip
+output "pri_ip" {
+    value = module.ec2.private_ip
 }
 
-output "ec2_instance_id" {
+output "id" {
     value = module.ec2.instance_id
 }
